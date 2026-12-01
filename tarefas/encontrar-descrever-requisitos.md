@@ -2,63 +2,66 @@
 
 **Descrição:** 
 
-Esta tarefa descreve como identificar os requisitos de explicabilidade de sistemas baseados em Inteligência Artificial, de forma que o escopo das necessidades de explicação possa ser determinado e alinhado aos objetivos dos stakeholders.
+Esta tarefa descreve como planejar e conduzir a elicitação dos requisitos de explicabilidade de um sistema baseado em Inteligência Artificial, a partir da Visão da Explicabilidade aprovada.
 
 Observação:
-Os resultados obtidos servem como base para a definição dos requisitos de explicabilidade.
+
+A Visão da Explicabilidade já foi aprovada e define o porquê e até onde vai a explicabilidade.
+Nesta tarefa, as necessidades da Visão são detalhadas em requisitos de explicabilidade: o que precisa ser explicado, para quem e em que contexto.
+Conteúdo, formato e mecanismos das explicações não são definidos aqui; eles são tratados nas tarefas Analisar os Requisitos de Explicabilidade e Especificar os Requisitos de Explicabilidade.
 
 [Disciplina: Requisitos](../disciplina/requisitos.md)
 
 **Objetivo**
 
-O propósito desta tarefa é identificar os requisitos de explicabilidade associados ao sistema baseado em Inteligência Artificial. Esses requisitos estabelecem uma compreensão compartilhada entre stakeholders e equipe de desenvolvimento sobre as necessidades de explicação e compreensão das decisões apoiadas pelo sistema. Os requisitos identificados constituem a base para a definição da Visão da Explicabilidade e para o alinhamento das expectativas dos stakeholders quanto ao que deve ser explicado, para quem as explicações serão fornecidas e em quais contextos elas serão utilizadas.
-
-O objetivo é obter uma compreensão inicial das necessidades de explicabilidade em um nível estratégico, permitindo delimitar o escopo da explicabilidade, identificar stakeholders relevantes, reconhecer restrições e expectativas associadas às explicações e estabelecer uma base para o posterior detalhamento dos requisitos de explicabilidade. Informações mais específicas sobre conteúdo, formato, mecanismos e níveis de explicação serão refinadas em atividades posteriores da Engenharia de Requisitos.
+O propósito desta tarefa é identificar e descrever os requisitos de explicabilidade do sistema e os requisitos complementares que os influenciam, de forma que stakeholders e equipe de desenvolvimento compartilhem o mesmo entendimento sobre o que deve ser explicado, para quem e em quais contextos. Os requisitos elicitados e aprovados são a entrada da tarefa Analisar os Requisitos de Explicabilidade.
 
 ## Relacionamentos
 
 **Papéis**  
 - **Executor Principal:** [Engenheiro de Requisitos](../papeis/engenheiro-requisitos.md)  
-- **Executores Adicionais:** [Arquiteto de Software](../papeis/arquiteto-software.md), [Desenvolvedor](../papeis/desenvolvedor.md), [Especialista de Domínio](../papeis/especialista-dominio.md), [Stakeholders](../papeis/stakeholders.md)[Testador](../papeis/testador.md), [Especialista Regulação](../papeis/especialista-etica-regulacao.md), [Especialista em IA](../papeis/especialista-IA.md)
+- **Executores Adicionais:** [Stakeholders](../papeis/stakeholders.md), [Especialista de Domínio](../papeis/especialista-dominio.md),  [Especialista em Ética e Regulação](../papeis/especialista-etica-regulacao.md), [Arquiteto de Software](../papeis/arquiteto-software.md) e [Gerente de Projetos](../papeis/gerente-projeto).
 
 **Entradas**  
 - **Obrigatório:**  
-   - [Visão da Explicabilidade](../artefatos/visao-explicabilidade.md)
+   - [Visão da Explicabilidade - Versão Aprovada](../artefatos/visao-explicabilidade.md)
 - **Opcional:**  
-  - Nenhum
+  - Base de Leis e Normas (apoio à identificação de requisitos complementares)
+  - Glossário
 - **Saídas:**  
-  - [Glossário](../artefatos/glossario.md)
-  - [Especificação da Explicabilidade](../artefatos/ERD.md)
+  - Plano de Elicitação da Explicabilidade
+  - Glossário (atualizado)
+  - Documento de Requisitos de Explicabilidade - DRE → seção 3, Requisitos Elicitados (versão aprovada)
+  - Review Findings (quando os requisitos não são aprovados)
 ---
 ## Passos
 
-***1. Obter Informações***
+Os passos correspondem às atividades do processo de Elicitação no BPMN do OpenUPExp: o passo 1 corresponde ao subprocesso 2.1, os passos 2 a 6 ao subprocesso 2.2 e o passo 7 ao subprocesso 2.3.
+
+***1. Planejar a elicitação da explicabilidade (2.1.1)***
 
 **O que fazer**
 
-Identificar e coletar informações relevantes sobre o sistema baseado em Inteligência Artificial, seu contexto de uso, os stakeholders envolvidos, os processos decisórios apoiados e as necessidades iniciais de explicabilidade. A elicitação pode ser realizada por meio de entrevistas, workshops, observação de atividades, análise documental, protótipos ou outras técnicas adequadas ao contexto do projeto.
+A partir da Visão da Explicabilidade aprovada, preparar a elicitação:
 
-O objetivo é compreender:
-- quais decisões são apoiadas pelo sistema;
-- quais stakeholders são impactados;
-- quais preocupações existem em relação à transparência e compreensão das decisões;
-- quais restrições regulatórias, organizacionais ou éticas devem ser consideradas.
+- definir o objetivo e o escopo da elicitação: quais necessidades da Visão serão detalhadas e quais decisões do sistema serão investigadas;
+- identificar as fontes de requisitos: classes de stakeholders e outras fontes (documentação, outros sistemas, contexto de negócio, normas);
+- escolher e justificar as técnicas de elicitação para cada fonte;
+- definir as perguntas norteadoras;
+- planejar as sessões.
 
 **Quem**
 
-Engenheiro de Requisitos, Stakeholders, Especialistas de Domínio e Especialistas em IA (quando aplicável)
+Engenheiro de Requisitos, com apoio do Gerente de Projeto
 
 **Onde registrar**
-[Visão da Explicabilidade](../artefatos/ERD.md)
-
-[Glossário](../artefatos/glossario.md)
+[Plano de Elicitação da Explicabilidade](../artefatos/plano_elicitação.md)
 
 **Boas Práticas**
 - Identificar stakeholders com diferentes perspectivas e responsabilidades.
-- Investigar situações em que explicações serão necessárias para apoiar decisões.
 - Considerar requisitos legais, regulatórios e organizacionais relacionados ao uso de IA.
 - Evitar discutir soluções de explicabilidade neste momento; o foco deve permanecer na compreensão das necessidades.
-- Registrar dúvidas, conflitos e riscos identificados durante a elicitação.
+- Escolher técnicas de elicitação adequadas a cada stakeholder.
 
 *Técnicas sugeridas*
 - Entrevistas, questionários e workshops com os stakeholders.
