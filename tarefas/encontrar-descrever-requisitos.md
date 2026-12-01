@@ -73,54 +73,56 @@ Engenheiro de Requisitos, com apoio do Gerente de Projeto
 
 
 
-***2. Identifique e capture os termos do domínio***
+***2. Obter as necessidades de explicabilidade (2.2.1)***
 
 **O que fazer**
-Identificar, documentar e manter um vocabulário comum entre os stakeholders e a equipe de desenvolvimento. Os termos devem representar conceitos relevantes do domínio da aplicação, do sistema de Inteligência Artificial e das necessidades de explicabilidade. A atividade busca reduzir ambiguidades e promover um entendimento compartilhado dos conceitos utilizados durante a elicitação e especificação dos requisitos.
+Conduzir as sessões previstas no plano e coletar, junto aos stakeholders e às demais fontes, as necessidades de explicabilidade. A elicitação busca responder:
 
-Além dos termos do domínio do negócio, recomenda-se identificar conceitos relacionados à explicabilidade, transparência, rastreabilidade, interpretação, explicação, recomendação, confiança, viés e outros conceitos relevantes para o contexto do sistema.
+- O que precisa ser explicado?
+- Quem precisa das explicações?
+- Quando, ou em que contexto, as explicações são necessárias?
+- Quais requisitos complementares influenciam a explicabilidade?
+
+Registrar cada necessidade com a sua fonte e a técnica utilizada.
 
 **Quem**
 
-Engenheiro de Requisitos, Stakeholders, Especialistas de Domínio e Especialistas em IA/AM (quando aplicável)
+[Engenheiro de Requisitos (facilitador)](../papeis/engenheiro-requisitos.md), [Stakeholders](../papeis/stakeholders.md)e [Especialistas de Domínio](../papeis/especialista-dominio.md).
 
 **Onde registrar**
 
-[Glossário](../artefatos/glossario.md)
+[DRE - seção 3.1 - Necessidades levantadas](../artefatos/DRE.md)
 
 **Boas Práticas**
-- Definir termos utilizando linguagem clara e objetiva.
-- Registrar sinônimos, siglas e acrônimos relevantes.
-- Evitar definições excessivamente técnicas quando o termo for utilizado por stakeholders não especialistas.
-- Validar os significados junto aos especialistas do domínio.
-- Atualizar o glossário continuamente à medida que novos termos forem identificados.
-- Garantir consistência entre os termos utilizados nos artefatos do projeto.
+- Investigar situações em que explicações serão necessárias para apoiar decisões.
+- Registrar as necessidades nas palavras dos stakeholders.
+- Registrar dúvidas, conflitos e riscos identificados durante a elicitação.
+- Atualizar o glossário com os termos do domínio e da explicabilidade que surgirem.
 
-***3. Identificar os stakeholders e suas necessidades de explicabilidade***
+***3. Identificar os requisitos de explicabilidade (2.2.2)***
 
-**O que fazer**
+Transformar as necessidades levantadas em requisitos de explicabilidade. Cada requisito deve indicar:
 
-Identificar os stakeholders que interagem, utilizam, supervisionam ou são impactados pelas decisões apoiadas pelo sistema baseado em Inteligência Artificial.
-Para cada stakeholder, identificar quais informações precisam ser explicadas, os objetivos dessas explicações, o contexto de uso e as expectativas relacionadas à compreensão das decisões do sistema.
-Esta atividade auxilia na definição do escopo inicial da explicabilidade e na identificação dos aspectos que deverão ser posteriormente detalhados.
+- o que precisa ser explicado (exemplo: decisão, recomendação, previsão ou outro);
+- para quem (stakeholder);
+- em que contexto a explicação é necessária.
 
+Agrupar necessidades semelhantes e manter a rastreabilidade de cada requisito às necessidades de origem.
+  
 **Quem**
 
-Engenheiro de Requisitos, Especialistas de Domínio e Stakeholders.
+[Engenheiro de Requisitos](../papeis/engenheiro-requisitos.md), [Especialistas de Domínio](../papeis/especialista-dominio.md) e [Stakeholders](../papeis/stakeholders.md).
 
 **Onde registrar**
 
-[Visão da Explicabilidade](../artefatos/ERD.md)
+[DRE - seção 3.2 - Requisitos de Explicabilidade elicitados](../artefatos/DRE.md)
 
 **Boas Práticas**
-- Considerar usuários finais, operadores, gestores, reguladores e demais partes interessadas.
+- Manter os requisitos no nível da necessidade (o quê, para quem, quando); o como é tratado na Análise e na Especificação.
 - Identificar diferentes níveis de conhecimento técnico entre os stakeholders.
-- Registrar objetivos distintos para as explicações, como compreensão, confiança, auditoria ou conformidade.
-- Evitar assumir que todos os stakeholders possuem as mesmas necessidades de explicabilidade.
-- Validar as necessidades identificadas diretamente com os stakeholders???
+- Evitar assumir que todos os stakeholders têm as mesmas necessidades de explicação.
  
-
-***4. Refinar necessidades de explicabilidade dos stakeholders***
+***4. Identificar os requisitos complementares (2.2.3)***
 
 **O que fazer**
 
@@ -129,105 +131,87 @@ Esta atividade auxilia na definição do escopo inicial da explicabilidade e na 
 
 **Quem**
 
-Engenheiro de Requisitos, Especialistas de Domínio e Especialistas em IA (quando aplicável)
+[Engenheiro de Requisitos](../papeis/engenheiro-requisitos.md), [Especialistas em Ética e Regulação](../papeis/especialista-regulação.md) e [Arquiteto de Software](../papeis/arquiteto-software.md).
 
 **Onde registrar**
 
-[[Visão da Explicabilidade](../artefatos/ERD.md)
+[DRE - seção 3.3 - Requisitos Complementares](../artefatos/DRE.md)
+
+**Boas Práticas**
+- Considerar as leis e normas aplicáveis ao domínio do sistema.
+- Registrar pressupostos e limitações técnicas do modelo de IA que possam afetar as explicações.
+
+
+***5. Elaborar os requisitos de explicabilidade***
+
+**O que fazer**
+
+Consolidar na seção 3 do DRE os requisitos de explicabilidade e os requisitos complementares: redigir cada requisito de forma clara, eliminar duplicidades e verificar se todos estão ligados às necessidades de origem. O resultado é a versão preliminar dos requisitos elicitados.
+
+**Quem**
+[Engenheiro de Requisitos](../papeis/engenheiro-requisitos.md)
+
+**Onde registrar**
+[DRE - seção 3 - Requisitos Elicitados (versão preliminar)](../artefatos/DRE.md)
 
 [Glossário](../artefatos/glossario.md)
 
-**Boas Práticas**
-- Focar inicialmente nos objetivos da explicabilidade, e não nas técnicas de explicação.
-- Identificar diferentes necessidades para diferentes perfis de stakeholders.
-- Considerar requisitos regulatórios, éticos e organizacionais relacionados à transparência.
-- Avaliar quais decisões possuem maior impacto e demandam maior nível de explicação.
-- Registrar conflitos ou divergências entre expectativas dos stakeholders.
+**Boas práticas**
+- Usar os termos definidos no glossário.
+- Garantir consistência com a Visão: cada requisito deve estar dentro do escopo definido na seção 6 (Definição do Escopo e Limites da Explicabilidade) da Visão.
 
-
-***5. Identificar e capturar requisitos adicionais relacionados à explicabilidade***
+***6. Obter consenso (2.2.5)***
 
 **O que fazer**
 
-Identificar restrições, dependências, pressupostos e requisitos complementares que possam influenciar a disponibilização das explicações.
-Esses requisitos podem estar relacionados a aspectos de desempenho, segurança, privacidade, rastreabilidade, auditoria, conformidade regulatória, documentação ou limitações técnicas do sistema de Inteligência Artificial.
+Apresentar os requisitos elicitados aos stakeholders, resolver divergências entre as necessidades de diferentes stakeholders e negociar os pontos em conflito. Registrar as decisões tomadas e as pendências.
 
 **Quem**
-Engenheiro de Requisitos, Stakeholders, Especialistas de Domínio e Especialistas em IA/AM (quando aplicável)
+
+[Engenheiro de Requisitos](../papeis/engenheiro-requisitos.md), [Stakeholders](../papeis/stakeholders.md), [Gerente de Projetos](../papeis/gerente-projeto.md)
 
 **Onde registrar**
-[Visão da Explicabilidade](../artefatos/ERD.md)
-
-[Lista de Itens de Trabalho] (Fora do escopo atual)
+[DRE - seção 3.4 - Decisões e pendências](../artefatos/DRE.md)
 
 **Boas práticas**
-- Considerar requisitos legais e regulatórios aplicáveis ao domínio.
-- Avaliar impactos da explicabilidade sobre desempenho e experiência do usuário.
-- Registrar pressupostos que possam afetar a geração das explicações.
-- Identificar limitações técnicas dos modelos de IA/AM utilizados.
-- Considerar necessidades de auditoria e rastreabilidade desde o início do projeto.
+- Realizar sessões colaborativas de revisão com os stakeholders envolvidos.
+- Registrar a justificativa de cada decisão.
 
-***6. Obter consenso***
+***7. Revisar e aprovar os requisitos elicitados (2.3)***
 
 **O que fazer**
 
-Revisar os requisitos de explicabilidade identificados junto aos stakeholders e à equipe do projeto para assegurar entendimento comum, consistência e alinhamento com os objetivos do sistema. O objetivo é validar se as necessidades identificadas representam adequadamente as expectativas dos stakeholders e se o escopo inicial da explicabilidade está devidamente definido.
+- Fazer a revisão formal dos requisitos elicitados com stakeholders e equipe técnica, verificando se estão corretos, completos, consistentes, dentro do escopo da Visão e rastreáveis às necessidades de origem.
+- Se os requisitos forem aprovados, consolidar a seção 3 do DRE. A versão aprovada é a entrada da tarefa Analisar os Requisitos de Explicabilidade.
+- Se os requisitos não forem aprovados, registrar os problemas identificados (Review Findings) e indicar qual parte do trabalho deve ser revista: o planejamento (2.1) ou a elicitação (2.2).
 
 **Quem**
+[Engenheiro de Requisitos](../papeis/engenheiro-requisitos.md), [Stakeholders](../papeis/stakeholders.md), [Gerente de Projetos](../papeis/gerente-projeto.md) e [Arquiteto de Software](../papeis/arquiteto-software.md)
 
-Engenheiro de Requisitos, Stakeholders, Equipe do Projeto
-
-**Onde registrar**
-[Visão da Explicabilidade](../artefatos/ERD.md)
-
-[Lista de Itens de Trabalho] (Fora do escopo atual)
-
-**Boas práticas**
-- Realizar revisões colaborativas.
-- Resolver ambiguidades e inconsistências identificadas.
-- Registrar decisões e justificativas relevantes.
-- Garantir alinhamento entre objetivos de negócio e necessidades de explicabilidade.
-- Validar os requisitos antes do detalhamento.
-
-***7. Atualizar a Lista de Itens de Trabalho (Fora do escopo atual)***
-
-**O que fazer**
-
-Registrar os requisitos de explicabilidade identificados para que possam ser acompanhados, priorizados, refinados e detalhados ao longo do projeto.
-Esses registros servirão como base para o planejamento das próximas atividades da Engenharia de Requisitos.
-
-**Quem**
-Engenheiro de Requisitos
 
 **Onde registrar**
-Lista de Itens de Trabalho
+[DRE - seção 3 - Requisitos elicitados](../artefatos/DRE.md)
+
+Review Findings (quando não aprovados)
 
 **Boas práticas**
-- Registrar cada requisito de forma clara e rastreável.
-- Associar requisitos aos stakeholders correspondentes.
-- Manter histórico de alterações e refinamentos.
-- Priorizar requisitos de acordo com os objetivos do projeto.
-- Garantir alinhamento entre a Lista de Itens de Trabalho e os artefatos produzidos.
+- Verificar se todas as classes de stakeholders previstas no plano foram consultadas.
+- Verificar se todas as necessidades da seção 4.1 da Visão dentro do escopo da elicitação geraram pelo menos um requisito.
 
 ## Principais considerações
-A colaboração com os Stakeholders nesta tarefa é crítica para o sucesso da implementação do requisito de explicabilidade. Veja o princípio [Colaborar para alinhar os interesses e compartilhar o entendimento???] para mais informações.
-
+A colaboração com os Stakeholders nesta tarefa é crítica para o sucesso da implementação do requisito de explicabilidade. A elicitação deve permanecer no nível das necessidades: decisões sobre conteúdo, formato e mecanismos das explicações são tomadas nas tarefas seguintes.
 
 
 ## Informações Adicionais
 
-**Listas de Verificação:**  
-- [Qualidade de Bons Requisitos de Explicabilidade](???)
-- [Requisitos Adicionais](???)
+**Artefatos:**  
+- [Plano de Elicitação da Explicabilidade](../artefatos/plano-elicitação.md)
+- [Documento de Requisitos de Explicabilidade - DRE](../artefatos/DRE.md)
 
-**Conceitos:**  
-- [Requisitos](#)
-
-  **Diretrizes:**  
-- [O que considerar](???)
 ---
 **Referências:**  
 - [Link para o OpenUP Original](file:///C:/Users/Livia%20Mancine/Downloads/OpenUP/Publish/openup/tasks/find_and_outline_requirements_90D272B9.html)
+- Washizaki, H. (ed.). Guide to the Software Engineering Body of Knowledge (SWEBOK Guide), version 4.0. IEEE Computer Society, 2024. Cap. 1, seção 2 – Requirements Elicitation.
 
 🧩 **OpenUP4ER — Framework de Engenharia de Requisitos para Explicabilidade em Sistemas de IA**
 
