@@ -98,5 +98,7 @@ As perguntas abaixo foram adaptadas da tarefa Encontrar e Descrever os Requisito
 
 ## Referências
 Washizaki, H. (ed.). Guide to the Software Engineering Body of Knowledge (SWEBOK Guide), version 4.0. IEEE Computer Society, 2024. Cap. 1, seção 2 – Requirements Elicitation.
+
 Liao, Q. V.; Gruen, D.; Miller, S. Questioning the AI: Informing Design Practices for Explainable AI User Experiences. In: Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems (CHI '20). ACM, 2020. DOI: 10.1145/3313831.3376590.
+
 OpenUP. Tarefa Encontrar e Descrever os Requisitos e Diretriz Técnicas para Obtenção de Requisitos. Eclipse Process Framework.
