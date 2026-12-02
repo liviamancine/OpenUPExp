@@ -160,7 +160,7 @@ Consolidar na seção 3 do DRE os requisitos de explicabilidade e os requisitos 
 - Usar os termos definidos no glossário.
 - Garantir consistência com a Visão: cada requisito deve estar dentro do escopo definido na seção 6 (Definição do Escopo e Limites da Explicabilidade) da Visão.
 
-***6. Obter consenso (2.2.5)***
+***6. Obter consenso (2.2.5) - opcional***
 
 **O que fazer**
 
