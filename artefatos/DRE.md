@@ -1,21 +1,31 @@
-# Documento de Referência de Especificação (DRE)
+# Documento de Requisitos de Explicabilidade (DRE)
 
-## 1. Documento: Definição da Visão
-
-# Documento de Visão — Requisito de Explicabilidade
 > **Projeto:** *Nome do Projeto*  
 > **Data:** dd/mm/aaaa  
 > **Versão:** 1.0  
-
 ---
+O DRE reúne os resultados das tarefas do OpenUPExp. Cada parte é preenchida por uma tarefa:
+
+|Parte| Conteúdo                  | Tarefa responsável                                 |
+|-----|---------------------------|----------------------------------------------------|
+|1    | Visão da Explicabilidade  |Definir a Visão                                    |
+|2    |Glossário                  |Definir a Visão, atualizado nas demais tarefas      |
+|3    |Requisitos Elicitados      |Encontrar e Descrever Requisitos de Explicabilidade|
+|4    |Análise de Requisitos      |Analisar Requisitos de Explicabilidade              |
+|5    |Especificação de Requisitos|Especificar Requisitos de Explicabilidade           |
+
+O [Plano de Elicitação](plano-elicitação.md) é um artefato separado: ele prepara a elicitação, e os resultados são registrados na Parte 3.
+
+
+# Parte 1 — Visão da Explicabilidade
 
 ## 1. Definição da Explicabilidade
 Este documento apresenta uma visão geral do requisito de explicabilidade.
 
 Sugestão:
-O problema da falta de explicabilidade em sistemas de Aprendizado de Máquina aplicados a [tarefa/objetivo do sistema] afeta diretamente [categoria de usuários impactados], pois gera [dificuldades ou limitações observadas, como falta de compreensão, perda de confiança, necessidade de transparência].
+O problema da falta de explicabilidade nas decisões do sistema de IA aplicado a [tarefa/objetivo do sistema] afeta diretamente [stakeholders impactados], pois gera [dificuldades observadas na prática, ex.: analistas não conseguem justificar uma recusa ao cliente; decisões são refeitas manualmente].
 
-Uma solução bem-sucedida deve fornecer [tipo de explicações desejadas: técnicas, claras, rastreáveis, contextualizadas, adaptadas ao usuário], permitindo que [usuário ou papel] consiga [ação esperada: entender os critérios utilizados, validar decisões, aumentar confiança, reduzir retrabalho, cumprir normas regulatórias].
+Uma solução bem-sucedida deve permitir que [stakeholder] consiga [ação esperada, ex.: entender os critérios usados em uma decisão, justificar a decisão a terceiros, identificar quando não seguir a recomendação].
 
 ---
 
@@ -26,10 +36,10 @@ Apresente uma declaração que resuma o problema que este projeto visa resolver.
 
 | Elemento                     | Descrição                                                                                         |
 |------------------------------|---------------------------------------------------------------------------------------------------|
-| **O problema da**            | falta de explicabilidade em sistemas de aprendizado de máquina                                    |
+| **O problema da**            | falta de explicabilidade em sistemas de IA                                    |
 | **afeta**                    | Stakeholders impactados: clientes, usuários finais, reguladores, administradores                  |
-| **cujo o impacto é**         | descrição das consequências: falta de confiança, barreiras legais, dificuldade de adoção, dificuldade de validação e retrabalho|
-| **uma solução bem sucedida seria**| benefícios esperados: transparência, auditoria, aceitação do sistema |
+| **cujo o impacto é**         | consequências observadas (exemplo: dificuldade de justificar decisões aos clientes, questionamentos em auditorias, usuários deixam de usar as recomendações do sistema, dificuldade de validação e retrabalho)|
+| **uma solução bem sucedida seria**| o que a solução deve permitir (ex.: que o analista entenda e justifique cada recomendação) |
 
 ### 2.2 Declaração de Posicionamento da Explicabilidade (fazer para cada perfil de usuário que necessita de explicabilidade)
 
@@ -48,6 +58,11 @@ Uma declaração de posicionamento comunica a intenção do produto e sua import
 
 ### 3.1 Resumo dos stakeholders 
 
+- descricao - Breve descrição do stakeholder e de sua relação com o sistema e/ou com a explicabilidade, conforme sustentado pelas informações disponíveis.
+
+- responsabilidade - Síntese das principais responsabilidades, interesses ou expectativas do stakeholder em relação à explicabilidade do sistema, derivada das informações produzidas nas atividades anteriores.
+
+
 | Stakeholders                     | Descrição                                      | Responsabilidade                                        |
 |------------------------------|------------------------------------------------|---------------------------------------------------------|
 | **Cliente**                  | representa a organização que financia o projeto| Garante que os requisitos de explicabilidade estejam alinhados com metas de negócio|
@@ -56,33 +71,33 @@ Uma declaração de posicionamento comunica a intenção do produto e sua import
 
 
 ### 3.2 Ambiente do usuário
-Detalhar o contexto de uso: onde os usuários interagem com explicações, necessidades de interfaces, restrições regulatórias, plataformas existentes.
+Descreva como os usuários trabalham e em que situações interagem com as decisões do sistema e com as explicações.
 
-– Plataformas utilizadas (web, mobile, desktop).
-– Restrições (regulatórias, de tempo real, acessibilidade).
-– Integração necessária com sistemas existentes.
+**Exemplos:**
+- Em que momento da atividade o usuário recebe a decisão ou recomendação do sistema.
+- Se a interação ocorre sob pressão de tempo ou em situações críticas.
+- Se o usuário trabalha sozinho ou precisa justificar a decisão a outras pessoas (clientes, gestores, auditores).
+- Com que frequência o usuário interage com o sistema.
+
+As plataformas e os ambientes que limitam a solução são registrados na seção 5.2.
 
 ## 4. Visão Geral da Explicabilidade 
 
-### 4.1 Necessidades e Funcionalidades 
+### 4.1 Necessidades 
 
 Evite detalhes de design. Mantenha as descrições das funcionalidades em um nível geral. Concentre-se nas capacidades necessárias e no porquê (não em como) elas devem ser implementadas. Registre a prioridade das partes interessadas e o lançamento planejado para cada funcionalidade.
 
-| Necessidade                     | Prioridade   | Característica/Aspecto Associado          | Planned Release|
-|---------------------------------|--------------|-------------------------------------------|----------------|
-| **Entender decisões do sistema**               | Alta| Transparência, Compreensibilidade   | Versão 1       |
-| **Possibilitar auditoria regulatória**         | Alta | Rastreabilidade, Confiabilidade das explicações | Versão 1|
-| **Explicações ajustadas ao perfil do usuário** | Média | Granularidade da explicação, Usabilidade das explicações | Versão 2|
-| **Garantir aderência a normas éticas e legais**| Alta | Ética e Conformidade legal | Versão 1|
+| Necessidade                     | Prioridade            |   Planned Release|
+|---------------------------------|-----------------------|-------------------------------------------|
+| **Entender por que o sistema chegou a uma decisão**     | Alta|   Versão 1  |
+| **Justificar decisões aos clientes**                    | Alta |  Versão 1|
+| **Permitir que auditores verifiquem decisões passadas** | Alta | Versão 2|
+| **Receber explicações adequadas ao próprio perfil**     | Média |  Versão 1|
 
+## 5. Restrições da Explicabilidade
 
-## 5. Requisitos Adicionais relacionados á Explicabilidade
+Esta seção descreve as restrições que impactam a explicabilidade do sistema: normas e regulamentos aplicáveis, plataformas e ambientes de uso, dependências e assunções. Mantenha as restrições em alto nível; parâmetros detalhados, como tempos de resposta e critérios de qualidade das explicações, são definidos na Especificação.
 
-Esta seção descreve requisitos adicionais relacionados à explicabilidade que não foram capturados como aspectos de funcionalidade em um nível geral. Inclui padrões aplicáveis, requisitos técnicos, restrições de design, dependências, requisitos de documentação e critérios de qualidade relacionados às explicações geradas pelo sistema.
-
-O que fazer?
-
-Levantar, analisar e documentar restrições regulatórias, técnicas, de qualidade, econômicas, temporais e de compatibilidade que impactam a explicabilidade, consolidando-as na seção “Requisitos Adicionais relacionados à Explicabilidade” do Documento de Visão.
 ---
 
 ### 5.1 Padrões, Normas e Regulamentos Aplicáveis
@@ -96,126 +111,113 @@ Liste normas técnicas, diretrizes regulatórias e regras organizacionais que im
 
 ---
 
-### 5.2 Requisitos de Plataforma, Hardware e Desempenho
+### 5.2 Plataforma e Ambientes
 
-Descreve requisitos técnicos que influenciam a geração e apresentação de explicações.
+Descreva as plataformas e os ambientes em que as explicações serão disponibilizadas.
 
 **Exemplos:**
-- As explicações devem ser geradas em **no máximo X segundos** após a decisão do modelo.
-- O sistema deve manter explicações disponíveis mesmo em ambientes com **baixa conectividade**.
-- A solução deve operar em **plataformas web e desktop** sem perda de clareza.
+- Plataformas web e desktop.
+- Ambientes com baixa conectividade.
+- Integração com sistemas já utilizados pelos usuários.
 
 ---
 
-### 5.3 Requisitos de Qualidade das Explicações
+### 5.3 Dependências e Assunções
 
-Define parâmetros de qualidade esperados para as explicações, incluindo limites rígidos e faixas aceitáveis.
-
-**Exemplos:**
-- **Usabilidade:** a explicação deve ser compreendida em menos de **30 segundos**.
-- **Robustez:** explicações não devem variar de forma inconsistente entre execuções similares.
-- **Tolerância a falhas:** caso a explicação não possa ser gerada, o sistema deve fornecer uma mensagem interpretável.
-- **Consistência:** o formato da explicação deve manter padrão entre versões.
-
----
-
-### 5.4 Restrições de Design, Dependências e Assunções
-
-Identifica fatores externos que influenciam a viabilidade ou o formato das explicações.
+Identifica fatores externos que influenciam a viabilidade da explicabilidade.
 
 **Exemplos:**
-- A arquitetura deve permitir logging de explicabilidade para auditoria posterior.
+- A arquitetura deve permitir o registro de informações para auditoria posterior.
 - O módulo de explicabilidade depende da disponibilidade de uma API de inferência estável.
-- Caso a plataforma do usuário não suporte visualizações avançadas, deve ser fornecida uma explicação textual alternativa.
 
 > **Nota:** Se qualquer dependência ou assunção mudar, esta Visão deverá ser revisada.
 
 ---
 
-### 5.5 Requisitos de Documentação e Suporte
-
-Define os materiais e orientações que devem acompanhar o sistema explicável.
-
-**Exemplos:**
-- Manual de interpretação das explicações.
-- Guia rápido para tomada de decisão.
-- Documentação de auditoria e critérios de explicabilidade.
-
----
-
-### 5.6 Priorização dos Outros Requisitos
-
-A tabela abaixo resume a prioridade desses requisitos, considerando estabilidade, benefício e risco.
+### 5.4 Priorização das Restrições
 
 | Requisito | Prioridade | Planned Release | 
 |-----------|------------|--------------|
-| Tempo máximo de geração da explicação | Alta | Versão 1|
-| Conformidade ética e regulatória | Alta | Versão 1 | 
-| Guia de interpretação das explicações | Média | Versão 1 | 
-| Suporte para explicações visuais | Média | Versão 2 | 
+| Conformidade com normas e regulamentos aplicáveis | Alta | Versão 1 | 
+| Operação em plataformas web e desktops | Alta | Versão 1 | 
 
 ---
 
+## 6. Definição do Escopo e Limites da Explicabilidade
 
+Especifique até onde a explicabilidade deve chegar, distinguindo os elementos do sistema que exigem explicação daqueles que não fazem parte do requisito.
 
+| Elemento | Descrição |
+|----------|-----------|
+| **Resultados que requerem explicação** | decisões, recomendações ou previsões do sistema que devem ser explicadas |
+| **Stakeholders que recebem explicações** | perfis que receberão explicações (ex.: usuários finais, especialistas de domínio, auditores) |
+| **Pontos de interação** | onde a explicação será apresentada (ex.: interface, API, relatórios) |
+| **Informações envolvidas** | dados, atributos e resultados do modelo envolvidos no processo explicativo |
+| **Fora do escopo** | decisões, módulos ou stakeholders que não serão contemplados |
 
+---
+# Parte 2 — Glossário
 
-## Limite da Explicabilidade
+Registre os termos do domínio e da explicabilidade usados no projeto, em ordem alfabética.
 
-#Definir os Limites da Explicabilidade (OpenUP4RE)
+| Termo | Definição | Sinônimos e siglas |
+|-------|-----------|--------------------|
+| *ex.: explicação local* | *explicação de uma decisão específica do sistema* | *—* |
 
-**Checklist prático para delimitar a explicabilidade (OpenUP4RE)**
-
-**Escopo da Explicação**
-
-- Quais decisões, recomendações, previsões do sistema exigem explicação?
-- Todas as decisões precisam ser explicadas, apenas as críticas, ou apenas as decisões solicitados pelo cliente?
-- A explicação é obrigatória, opcional ou sob demanda?
-
-**Stakeholders**
-
-- Quem precisa receber explicações? (essa informação já existe nos passos anteriores)
-- Todos os stakeholders recebem o mesmo tipo de explicação?
-- Algum stakeholder não deve receber certos detalhes?
-
-**Tipo e Forma de Explicação**
-
-- Explicação local, global ou ambas?
-- Forma: textual, visual, numérica, simbólica?
-- Linguagem técnica ou acessível?
-
-**Momento da explicação**
-
-- A explicação será fornecida antes, durante ou após a decisão?
-- A explicação pode ser solicitada sob demanda?
-
-**Entradas e saídas**
-- Quais dados de entrada influenciam a explicação?
-- Quais informações fazem parte da saída explicativa?
-- Existem dados sensíveis que não devem aparecer na explicação?
-
-**Restrições**
-
-- Existem limitações técnicas para explicar certos modelos?
-- Há restrições legais ou regulatórias?
-- O custo computacional da explicação é aceitável?
-
-**Rastreabilidade**
-
-- A explicação pode ser auditada posteriormente?
-- Existe necessidade de versionamento?
-
-## 2. Documento: Glossário
-
-# Documento Glossário — Requisito de Explicabilidade
-> **Projeto:** *Nome do Projeto*  
-> **Data:** dd/mm/aaaa  
-> **Versão:** 1.0  
 
 ---
 
-## 1. Lista de nomes 
+# Parte 3 — Requisitos Elicitados
 
+Esta parte registra o resultado da tarefa [Encontrar e Descrever Requisitos de Explicabilidade](../tarefas/encontrar-descrever-requisitos.md). Os requisitos ficam no nível da necessidade: o que precisa ser explicado, para quem e em que contexto. Conteúdo, formato e mecanismos das explicações são definidos na Análise e na Especificação.
+
+---
+
+## 3.1 Necessidades levantadas
+
+Registre cada necessidade nas palavras do stakeholder, com a fonte e a técnica utilizada (ver [Plano de Elicitação](plano-elicitação.md)).
+
+| ID | Necessidade | Stakeholder / fonte | Técnica / sessão | Necessidade da Visão (seção 4.1) |
+|----|-------------|---------------------|------------------|----------------------------------|
+| *NEC-01* | *"Quando o sistema nega o crédito, não sei o que dizer ao cliente."* | *analista de crédito* | *entrevista, sessão 1* | Justificar decisões aos clientes |
+
+---
+
+## 3.2 Requisitos de explicabilidade elicitados
+
+| ID | Requisito | O que explicar | Para quem | Contexto | Necessidades de origem |
+|----|-----------|----------------|-----------|----------|------------------------|
+| *REQ-01* | *O sistema deve explicar ao analista de crédito por que uma solicitação foi aprovada ou negada* | *decisão de aprovar ou negar o crédito* | *analista de crédito* | *atendimento ao cliente após a decisão* | *NEC-01* |
+
+---
+## 3.3 Requisitos complementares
+
+| ID | Requisito complementar | Tipo | Fonte | Requisitos de explicabilidade afetados |
+|----|------------------------|------|-------|----------------------------------------|
+| *RC-01* | *As explicações não devem expor dados pessoais de outros clientes.* | *privacidade* | *LGPD* | *REQ-01* |
+
+Exemplo de tipos possíveis: privacidade, segurança, desempenho, auditoria e rastreabilidade, conformidade legal e regulatória, limitação técnica do modelo.
+
+---
+
+## 3.4 Decisões e pendências (opcional)
+
+Use esta seção quando houver decisões ou pendências relevantes a registrar durante a obtenção de consenso.
+
+| Data | Decisão ou pendência | Requisitos envolvidos | Responsável |
+|------|----------------------|-----------------------|-------------|
+| *dd/mm/aaaa* | *ex.: necessidades divergentes entre analistas e auditores resolvidas em reunião* | *REQ-01* | *Engenheiro de Requisitos* |
+
+---
+# Parte 4 — Análise dos Requisitos
+
+*A definir na revisão da tarefa Analisar Requisitos de Explicabilidade.*
+
+---
+
+# Parte 5 — Especificação dos Requisitos
+
+*A definir na revisão da tarefa Especificar Requisitos de Explicabilidade.*
 
 
 
