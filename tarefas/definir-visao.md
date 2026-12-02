@@ -171,7 +171,8 @@ Engenheiro de Requisitos, Arquiteto de Software e Gerente de Projeto.
 
 **Onde registrar**
 
-- Veja Tarefa: [Checklist para delimitar explicabilidade](../tarefas/checklist-explicabilidade.md)
+- Use o Checklist para Delimitar a Explicabilidade e registre as respostas na seção 6 da Visão da Explicabilidade.
+- Tarefa: [Checklist para delimitar explicabilidade](../orientacoes/checklist-explicabilidade.md)
 
 ---
 
