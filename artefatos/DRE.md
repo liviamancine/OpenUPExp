@@ -211,9 +211,73 @@ Use esta seção quando houver decisões ou pendências relevantes a registrar d
 ---
 # Parte 4 — Análise dos Requisitos
 
-*A definir na revisão da tarefa Analisar Requisitos de Explicabilidade.*
+Esta parte registra o resultado da tarefa [Analisar Requisitos de Explicabilidade](../tarefas/analisar-requisito.md). Os IDs dos requisitos (REQ) são os mesmos da Parte 3.
+
+## 4.1 Caracterização dos requisitos
+
+| Requisito | Contexto de uso | Impacto da decisão | Obrigações regulatórias, éticas ou organizacionais | Aspecto explicativo |
+|-----------|-----------------|--------------------|----------------------------------------------------|---------------------|
+| *REQ-01* | *atendimento ao cliente após a decisão* | *alto: afeta o acesso ao crédito* | *LGPD, art. 20* | *Justificativa* |
 
 ---
+
+## 4.2 Mapa de contribuições meio-fim
+
+Registre a contribuição principal e as contribuições secundárias de cada requisito. Requisitos não cobertos pela taxonomia são registrados com o aspecto "Não coberto" e a decisão tomada.
+
+| Requisito | Requisito do catálogo | Aspecto de qualidade | Contribuição | Rótulo | Justificativa |
+|-----------|-----------------------|----------------------|--------------|--------|---------------|
+| *REQ-01* | *ER01* | *Trustworthiness* | *principal* | *Help (+)* | *[o que a explicação disponibiliza] permite [quem] [efeito no aspecto]* |
+| *REQ-01* | *ER01* | *Transparency* | *secundária (limitações, com ER02)* | *Some+* | *…* |
+
+---
+## 4.3 Tipos de explicação
+
+| Requisito | Tipo(s) de explicação | Forma de apresentação | Justificativa |
+|-----------|-----------------------|-----------------------|---------------|
+| *REQ-01* | *Example-based Explanation* | *textual: lista dos casos anteriores mais semelhantes e o resultado de cada um* | *o analista entende a decisão comparando a solicitação com casos semelhantes já avaliados, sem precisar de detalhes técnicos do modelo* |
+
+---
+## 4.4 Conflitos e resoluções
+
+| ID | Requisitos envolvidos | Conflito | Resolução proposta |
+|----|-----------------------|----------|--------------------|
+| *CF-01* | *REQ-01, RC-01* | *detalhar fatores da decisão x não expor dados pessoais* | *apresentar fatores agregados* |
+
+---
+
+## 4.5 Dependências e restrições
+
+| Requisito | Depende de | Restrição | Origem da restrição | Impacto |
+|-----------|------------|-----------|---------------------|---------|
+| *REQ-01* | *rastreabilidade das decisões* | *proteção de dados pessoais* | *LGPD* | *limita os atributos exibidos* |
+
+---
+
+## 4.6 Viabilidade
+
+| Requisito | Técnica | Regulatória | Operacional | Econômica | Observações |
+|-----------|---------|-------------|-------------|-----------|-------------|
+| *REQ-01* | *Sim* | *Sim* | *Sim* | *Sim* | *o modelo suporta explicações locais* |
+
+---
+
+## 4.7 Priorização
+
+| Requisito | Prioridade (MoSCoW) | Justificativa |
+|-----------|---------------------|---------------|
+| *REQ-01* | *Must Have* | *necessidade de alta prioridade na Visão; contribui para Trustworthiness e Transparency* |
+
+---
+
+## 4.8 Decisões e pendências (opcional)
+
+| Data | Decisão ou pendência | Requisitos envolvidos | Responsável |
+|------|----------------------|-----------------------|-------------|
+| *dd/mm/aaaa* | *…* | *REQ-01* | *Engenheiro de Requisitos* |
+
+
+
 
 # Parte 5 — Especificação dos Requisitos
 
