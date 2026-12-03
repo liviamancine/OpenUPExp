@@ -1,18 +1,17 @@
 # Tarefa: Analisar Requisitos de Explicabilidade (Passos)
 
 **Descrição:**  
-Definir a análise dos requisitos de explicabilidade
+Esta tarefa descreve como analisar os requisitos de explicabilidade elicitados: caracterizá-los, associá-los aos aspectos de qualidade para os quais contribuem, mapeá-los para tipos de explicação, analisar conflitos, dependências e viabilidade, e priorizá-los.
 
 Observação:
 
 - O problema de explicabilidade já foi reconhecido durante a fase de Concepção.
 - A Visão da Explicabilidade foi definida e fornece o contexto estratégico para a análise.
-- Os requisitos de explicabilidade foram elicitados e representam as necessidades iniciais dos stakeholders, embora ainda possam ser refinados ao longo do projeto.
-- Nesta tarefa, os requisitos são analisados quanto à sua consistência, aos aspectos de qualidade que ajudam a alcançar, à viabilidade, às dependências, aos conflitos e às prioridades, sendo posteriormente refinados e associados aos aspectos explicativos mais adequados.
+- Os requisitos de explicabilidade foram elicitados e aprovados (DRE, Parte 3) e representam as necessidades iniciais dos stakeholders, embora ainda possam ser refinados ao longo do projeto.
 - A explicabilidade é tratada como um requisito-meio: cada requisito de explicabilidade deve estar associado a pelo menos um aspecto de qualidade (fim) que justifique sua existência. Essa associação é apoiada pela Taxonomia meio-fim de explicabilidade.
-- O resultado desta atividade constitui a base para a especificação detalhada dos requisitos de explicabilidade na tarefa **Especificar os Requisitos de Explicabilidade**.
+- O resultado desta tarefa constitui a base para a especificação detalhada dos requisitos na tarefa **Especificar os Requisitos de Explicabilidade**.
 
-[Disciplina: Requisitos](requisitos.md)
+[Disciplina: Requisitos](../disciplina/requisitos.md)
 
 **Objetivo**
 
@@ -22,39 +21,41 @@ A análise de explicabilidade tem como objetivo transformar as necessidades de e
 
 **Papéis**  
 - **Executor Principal:** [Engenheiro de Requisitos](../papeis/engenheiro-requisitos.md)  
-- **Executores Adicionais:** [Arquiteto de Software](../papeis/arquiteto-software.md), [Gerente de Projetos](../papeis/gerente-projeto.md), 
-[Especialista Ética](../papeis/especialista-etica-regulacao) e [Stakeholders](../papeis/stakeholders)
+- **Executores Adicionais:** [Arquiteto de Software](../papeis/arquiteto-software.md),  [Especialista de Domínio](../papeis/especialista-dominio.md), [Especialista em IA](../papeis/especialista-IA.md), [Especialista em Ética e Regulação](../papeis/especialista-etica-regulacao),[Arquiteto de Software](../papeis/arquiteto-software.md), [Gerente de Projeto](../papeis/gerente-projeto.md)
+
 
 **Entradas**  
 - **Obrigatório:**  
-  - Escopo do Projeto
-  - Necessidade da Explicabilidade Reconhecida
-  - Elicitação dos requisitos de explicabilidade
+  - [Documento de Requisitos de Explicabilidade - DRE](../artefatos/DRE.md) → Parte 3, Requisitos Elicitados (versão aprovada)
   - Taxonomia meio-fim de explicabilidade (Catálogo de aspectos de qualidade, Catálogo de requisitos de explicabilidade e Matriz de contribuições)
+    
+- **Opcional:**
+  - [Visão da Explicabilidade](../artefatos/visao-explicabilidade.md)
+  - Base de Leis e Normas (apoio à verificação de Compliance e Fairness)
 
-- **Opcional:**  
-  - [Lista de Item de Trabalho](#)
-  - Base de normas e leis (apoio à verificação de Compliance e Fairness)
+**Saídas**
+- [Documento de Requisitos de Explicabilidade - DRE](../artefatos/DRE.md) → Parte 4, Análise dos Requisitos (versão aprovada)
+- Mapa de contribuições meio-fim (DRE, seção 4.2)
+- [Glossário](../artefatos/glossario.md) (atualizado)
+- Review Findings (quando a análise não é aprovada)
 
-- **Saídas Intermediárias:**  
-  - [Glossário](#)
-  - [Lista de Item de Trabalhos](#)
-  - Mapa de contribuições meio-fim
-  - [Documento de Requisitos de Explicabilidade - DRE](../artefatos/DRE.md)
 ---
 
 ## Passos
-***1. Consolidar e Caracterizar requisitos de explicabilidade***
+
+Os passos correspondem às atividades do processo de Análise no BPMN do OpenUPExp: o passo 1 corresponde ao subprocesso 3.1, os passos 2 a 9 ao subprocesso 3.2 e o passo 10 ao subprocesso 3.3.
+
+***1. Revisar e caracterizar os requisitos de explicabilidade (3.1)***
 
 **O que fazer**
 
-Analisar cada requisito de explicabilidade identificado durante a elicitação para compreender seu contexto de uso e seus objetivos. O propósito desta atividade é obter informações suficientes para apoiar a seleção de aspectos explicativos adequados, a associação a aspectos de qualidade e a identificação de possíveis riscos, conflitos ou limitações.
+Revisar os requisitos elicitados e caracterizar cada um para compreender seu contexto de uso e seus objetivos. O propósito desta atividade é obter informações suficientes para apoiar a classificação dos aspectos explicativos, a associação a aspectos de qualidade e a identificação de possíveis riscos, conflitos ou limitações.
 
-Para cada requisito, validar:
+Para cada requisito, registrar:
 
-- Em qual contexto a explicação será utilizada
-- Qual o impacto da decisão apoiada pelo sistema
-- Quais requisitos regulatórios, éticos ou organizacionais estão associados
+- em qual contexto a explicação será utilizada
+- qual o impacto da decisão apoiada pelo sistema
+- quais requisitos regulatórios, éticos ou organizacionais estão associados
 
 **Quem**
 
@@ -62,14 +63,13 @@ Para cada requisito, validar:
 
 **Onde registrar**
 
-- [Documento de Requisitos de Explicabilidade - DRE](../artefatos/DRE.md) 
+- [DRE](../artefatos/DRE.md) → seção 4.1 Caracterização dos requisitos 
 
 **Boas Práticas**
 
 - Considerar diferentes perfis de stakeholders
 - Registrar o contexto de uso da explicação
 - Avaliar o impacto da decisão apoiada pelo sistema
-- Identificar requisitos regulatórios associados
 - Usar, sempre que possível, os mesmos termos do Catálogo de requisitos de explicabilidade para os elementos de informação (por exemplo, "limitações", e não "restrições" em um requisito e "limitações" em outro).
 
   *Perguntas úteis*
@@ -78,14 +78,12 @@ Para cada requisito, validar:
 - Qual o risco associado à decisão?
 - Qual o objetivo principal da explicação?
 - Existe obrigação regulatória para explicar a decisão?
-- Existe obrigação regulatória para explicar a decisão?
 
-
-***2. Classificar aspectos explicativos***
+***2. Classificar aspectos explicativos (3.2.1)***
 
 **O que fazer**
 
-Classificar os requisitos de acordo com o aspecto explicativo predominante. Essa classificação auxilia na escolha dos aspectos explicativos mais adequados e facilita a análise posterior.
+Classificar os requisitos de acordo com o aspecto explicativo predominante. Essa classificação facilita a escolha dos tipos de explicação e a análise posterior.
 
 O aspecto explicativo descreve a natureza da explicação (o que o stakeholder quer fazer com ela). Ele não se confunde com o aspecto de qualidade do passo 3, que descreve a qualidade do sistema de IA que a explicação ajuda a alcançar.
 
@@ -107,7 +105,7 @@ Exemplo:
 
 **Onde registrar**
 
-- [Documento de Requisitos de Explicabilidade - DRE](../artefatos/DRE.md) 
+[DRE](../artefatos/DRE.md) → seção 4.1 Caracterização dos requisitos (coluna Aspecto explicativo)
 
 **Boas Práticas**
 
@@ -115,7 +113,7 @@ Exemplo:
 -  Validar a classificação junto aos stakeholders.
 -  Evitar assumir que todos os usuários possuem os mesmos objetivos.
 
- ***3. Mapear para tipos de explicação***
+ ***3. Associar requisitos a aspectos de qualidade (3.2.2)***
 
 **O que fazer**
 
@@ -125,7 +123,6 @@ Associar cada requisito de explicabilidade (meio) aos aspectos de qualidade do s
     Make (++): disponibilizar a informação é o próprio aspecto (por exemplo, Transparency).
     Help (+): a explicação contribui, mas o aspecto depende também da pessoa ou de outros elementos do sistema.
     Some+: a contribuição é positiva, mas de grau incerto.
-
 - Contribuições secundárias: quando o requisito compartilha um elemento de informação ou uma característica da explicação com outro requisito do catálogo, ele também  contribui para o aspecto de qualidade desse outro requisito. Essas contribuições são registradas como Some+.
 - Revisão pelo engenheiro: aceitar, ajustar ou promover cada contribuição (por exemplo, de Some+ para Help), conforme o contexto do projeto.
 - Requisitos não cobertos: quando o requisito não se associa a nenhum aspecto da taxonomia, o engenheiro de requisitos decide como proceder, por exemplo, encaminhá-lo à análise de conflitos (passo 5) ou questionar sua necessidade junto aos stakeholders. A decisão e sua justificativa devem ser registradas.
@@ -154,8 +151,7 @@ Engenheiro de Requisitos (líder), Stakeholders e Especialista em Ética e Regul
 
 **Onde registrar**
 
-- Mapa de contribuições meio-fim (requisito, aspecto de qualidade, tipo de contribuição, rótulo e justificativa)
-- [Documento de Requisitos de Explicabilidade - DRE](../artefatos/DRE.md) 
+[DRE](../artefatos/DRE.md) → seção 4.2 Mapa de contribuições meio-fim (requisito, aspecto de qualidade, tipo de contribuição, rótulo e justificativa)
 
 
 **Boas práticas**
@@ -166,7 +162,7 @@ Engenheiro de Requisitos (líder), Stakeholders e Especialista em Ética e Regul
 - Registrar os requisitos não cobertos pela taxonomia; eles apoiam a evolução da taxonomia.
 
 ---
-***4. Analisar conflitos e divergências***
+***4. Mapear para tipos de explicação (3.2.3)***
 
 **O que fazer**
 
@@ -174,8 +170,8 @@ Associar cada requisito de explicabilidade a um ou mais tipos de explicação qu
 
 Exemplo:
 
-|Necessidade    |Tipo de Explicação                         |
-----------------|-------------------------------------------|
+|Necessidade                    |Tipo de Explicação         |
+--------------------------------|---------------------------|
 |Justificativa clínica          |	Feature Importance        |
 |Explicar caso específico	      |Local Explanation          |
 |Explicar comportamento geral	  |Global Explanation         |
@@ -190,7 +186,7 @@ Engenheiro de Requisitos, Stakeholders, Especialistas de Domínio e Especialista
 
 **Onde registrar**
 
-- [Documento de Requisitos de Explicabilidade - DRE](../artefatos/DRE.md) 
+[DRE](../artefatos/DRE.md) → seção 4.3 Tipos de explicação
 
 **Boas Práticas**
 
@@ -199,8 +195,15 @@ Engenheiro de Requisitos, Stakeholders, Especialistas de Domínio e Especialista
 - Considerar o aspecto de qualidade associado ao requisito na escolha do tipo de explicação.
 - Registrar justificativas para o mapeamento realizado.
 
+*Perguntas úteis*
+- A explicação deve ser local (uma decisão específica), global (o comportamento geral do modelo) ou ambas?
+- Em que forma a explicação será apresentada: textual, visual, numérica ou simbólica?
+- A linguagem deve ser técnica ou acessível ao stakeholder?
+- A explicação será fornecida antes, durante ou após a decisão?
+- A explicação pode ser solicitada sob demanda?
+
 ---
-***5. Analisar conflitos e divergências***
+***5. Analisar conflitos (3.2.4)***
 
 **O que fazer**
 
@@ -218,20 +221,21 @@ Observação: a taxonomia meio-fim registra apenas contribuições positivas. Co
 
 **Quem**
 
-Engenheiro de Requisitos, Stakeholders, Especialistas de Domínio e Especialistas em IA
+Engenheiro de Requisitos, Stakeholders, Especialistas de Domínio e Especialistas em IA.
 
 **Onde registrar**
 
-- [Documento de Requisitos de Explicabilidade - DRE](../artefatos/DRE.md) 
+[DRE](../artefatos/DRE.md) → seção 4.4 Conflitos e resoluções
 
-Boas Práticas
+**Boas Práticas**
 
 - Registrar explicitamente os conflitos identificados.
 - Envolver stakeholders afetados na resolução.
 - Documentar justificativas para as decisões tomadas.
 
+---
 
-***6. Analisar dependências e restrições***
+***6. Analisar dependências e restrições (3.2.5)***
 
 **O que fazer**
 
@@ -249,13 +253,15 @@ Engenheiro de Requisitos (facilitador), Stakeholders, Gerente de Projeto, Arquit
 
 **Onde registrar**
 
-- [Documento de Requisitos de Explicabilidade - DRE](../artefatos/DRE.md) 
+[DRE](../artefatos/DRE.md) → seção 4.5 Dependências e restrições
 
 **Boas Práticas**
 
-- [VAMOS TER UM DOCUMENTO INDICANDO BOAS PRÁTICAS?](#)
+- Considerar os requisitos complementares registrados na elicitação (DRE, seção 3.3).
+- Registrar a origem de cada restrição (norma, decisão organizacional, limitação técnica).
+- Verificar se uma restrição afeta mais de um requisito.
 
-***8. Avaliar viabilidade dos requisitos***
+***8. Avaliar viabilidade (3.2.6)***
 
 **O que fazer**
 
@@ -269,15 +275,13 @@ Sugestão: matriz de avaliação de viabilidade:
 | Viabilidade operacional         | Compatível com o fluxo de trabalho do usuário |Sim/Não  |
 | Viabilidade econômica           | Custo aceitável para o projeto                |Sim/Não  |
 
-
-
 **Quem**
 
 Engenheiro de Requisitos (facilitador), Arquiteto de Software, Especialista em IA, Especialista de domínio,  Gerente de Projeto e Stakeholders (quando necessário).
 
 **Onde registrar**
 
-- [Documento de Requisitos de Explicabilidade - DRE](../artefatos/DRE.md) 
+[DRE](../artefatos/DRE.md) → seção 4.6 Viabilidade
 
 **Boas Práticas**
 
@@ -287,7 +291,7 @@ Engenheiro de Requisitos (facilitador), Arquiteto de Software, Especialista em I
 - Identificar riscos que possam comprometer a qualidade ou a efetividade das explicações.
 - Revisar a viabilidade sempre que houver mudanças significativas nos requisitos, na arquitetura ou no modelo de IA.
 
-***7. Priorizar requisitos usando MoScoW***
+***8. Priorizar requisitos usando MoSCoW (3.2.7)***
 
 **O que fazer**
 
@@ -308,7 +312,7 @@ Engenheiro de Requisitos (facilitador), Stakeholders, Gerente de Projeto, Arquit
 
 **Onde registrar**
 
-- [Documento de Requisitos de Explicabilidade - DRE](../artefatos/DRE.md) 
+[DRE](../artefatos/DRE.md) → seção 4.7 Priorização
 
 **Boas Práticas**
 
@@ -329,30 +333,49 @@ Engenheiro de Requisitos (facilitador), Stakeholders, Gerente de Projeto, Arquit
 
 **Onde registrar**
 
-- [Documento de Requisitos de Explicabilidade - DRE](../artefatos/DRE.md) 
+[DRE](../artefatos/DRE.md) → seção 4.8 Decisões e pendências (opcional)
 
 **Boas Práticas**
 
 - Promover revisões colaborativas envolvendo representantes dos principais stakeholders.
 - Registrar justificativas para decisões, conflitos resolvidos e requisitos adiados.
-- Garantir que todos os requisitos priorizados possuam consenso suficiente antes da especificação.
-- Verificar a rastreabilidade entre os requisitos elicitados, os requisitos refinados e a Visão da Explicabilidade.
 
+---
+***10. Revisar e aprovar a análise (3.3)***
+
+**O que fazer**
+
+- Fazer a revisão formal da Parte 4 do DRE com stakeholders e equipe técnica, verificando se todos os requisitos foram caracterizados, associados a pelo menos um aspecto de qualidade (ou registrados como não cobertos), mapeados para tipos de explicação, avaliados quanto à viabilidade e priorizados.
+- Se a análise for aprovada, consolidar a Parte 4 do DRE. A versão aprovada é a entrada da tarefa **Especificar os Requisitos de Explicabilidade**.
+- Se a análise não for aprovada, registrar os problemas identificados (Review Findings) e indicar qual parte do trabalho deve ser revista: a preparação (3.1) ou a análise (3.2).
+
+**Quem**
+
+Engenheiro de Requisitos (facilitador), Stakeholders, Gerente de Projeto e Arquiteto de Software.
+
+**Onde registrar**
+
+[DRE](../artefatos/DRE.md) → Parte 4, Análise dos Requisitos (versão aprovada)
+
+Review Findings (quando não aprovada)
+
+**Boas Práticas**
+
+- Verificar a rastreabilidade entre os requisitos elicitados (Parte 3), os requisitos analisados (Parte 4) e a Visão da Explicabilidade.
+- Garantir que todos os requisitos priorizados possuam consenso suficiente antes da especificação.
 
 ---
 
+
 ## Informações Adicionais
 
-**Listas de Verificação:**  
-- [Documento de Visão de Explicabilidade](../tarefas/documento-requisito.md) 
+**Artefatos:**
+- [Documento de Requisitos de Explicabilidade - DRE](../artefatos/DRE.md)
+- Taxonomia meio-fim de explicabilidade
 
-**Conceitos:**  
+**Conceitos:**
 - [Requisitos](#)
-- Taxonomia meio-fim de explicabilidade Diretrizes:
-- Revisão eficaz de Requisitos
-- Técnicas Para Obtenção de Requisitos de Explicabilidade
 
- 
 ---
 **Referências:**  
 - [Link para o OpenUP Original](file:///C:/Users/Livia%20Mancine/Downloads/OpenUP/Publish/openup/tasks/define_vision_9D36CF2F.html)
