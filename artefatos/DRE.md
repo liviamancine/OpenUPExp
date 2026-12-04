@@ -281,12 +281,70 @@ Registre a contribuição principal e as contribuições secundárias de cada re
 
 # Parte 5 — Especificação dos Requisitos
 
-*A definir na revisão da tarefa Especificar Requisitos de Explicabilidade.*
+Esta parte registra o resultado da tarefa [Especificar os Requisitos de Explicabilidade](../tarefas/especificar-requisitos.md). Os IDs dos requisitos (REQ, RC) são os mesmos das Partes 3 e 4.
 
+---
+## 5.1 Requisitos selecionados para especificação
 
+Registre os requisitos especificados nesta iteração, com base na priorização (seção 4.7), na viabilidade (seção 4.6) e nas dependências (seção 4.5).
 
+| Requisito | Prioridade (MoSCoW) | Selecionado nesta iteração? | Justificativa |
+|-----------|---------------------|-----------------------------|---------------|
+| *REQ-01* | *Must Have* | *Sim* | *requisito essencial; viável e sem dependências pendentes* |
 
+---
 
+## 5.2 Histórias de Usuário
+
+Formato: Como <stakeholder>, Quero <necessidade de explicabilidade>, Para <benefício esperado>.
+
+| ID | Requisito | História de Usuário |
+|----|-----------|---------------------|
+| *HU-01* | *REQ-01* | *Como analista de crédito, quero ver os casos anteriores mais semelhantes à solicitação e o resultado de cada um, para entender e justificar ao cliente por que a solicitação foi aprovada ou negada.* |
+
+---
+
+## 5.3 Características da explicação
+
+Parta do tipo e da forma de explicação definidos na seção 4.3. Alterações em relação à análise devem ser justificadas.
+
+| HU | Característica | Especificação |
+|----|----------------|---------------|
+| *HU-01* | *Público-alvo* | *analista de crédito* |
+| *HU-01* | *Tipo de explicação* | *Example-based Explanation* |
+| *HU-01* | *Conteúdo* | *casos anteriores mais semelhantes, o resultado de cada um e o grau de semelhança com a solicitação* |
+| *HU-01* | *Forma de apresentação* | *textual (lista de casos)* |
+| *HU-01* | *Nível de detalhamento e linguagem* | *linguagem acessível, sem termos técnicos do modelo* |
+| *HU-01* | *Momento* | *após a decisão, sob demanda* |
+| *HU-01* | *Restrições* | *os casos são apresentados sem dados pessoais de outros clientes (CF-01, RC-01)* |
+
+---
+
+## 5.4 Critérios de aceitação
+
+Formato: Dado–Quando–Então (Given–When–Then). Cada característica da seção 5.3 deve ser coberta por pelo menos um critério.
+
+| ID | HU | Critério de aceitação |
+|----|----|-----------------------|
+| *CA-01.1* | *HU-01* | *Dado que uma solicitação de crédito foi avaliada pelo sistema, quando o analista solicitar a explicação do resultado, então o sistema apresenta os casos anteriores mais semelhantes, com o resultado de cada um.* |
+| *CA-01.2* | *HU-01* | *Dado que a explicação foi apresentada, quando o analista consultar os casos semelhantes, então nenhum dado pessoal de outros clientes é exibido.* |
+
+---
+
+## 5.5 Matriz de rastreabilidade
+
+| Necessidade da Visão (seção 4.1) | Necessidade | Requisito | Requisito do catálogo | Aspecto de qualidade | Prioridade | HU | Critérios de aceitação |
+|----------------------------------|-------------|-----------|-----------------------|----------------------|------------|----|------------------------|
+| *Justificar decisões aos clientes* | *NEC-01* | *REQ-01* | *ER01* | *Trustworthiness* | *Must Have* | *HU-01* | *CA-01.1, CA-01.2* |
+| *—* | *—* | *RC-01* | *—* | *—* | *—* | *HU-01* | *CA-01.2* |
+
+---
+
+## 5.6 Decisões e pendências (opcional)
+
+| Data | Decisão ou pendência | Requisitos envolvidos | Responsável |
+|------|----------------------|-----------------------|-------------|
+| *dd/mm/aaaa* | *ex.: grau de semelhança exibido como percentual, acordado com os analistas* | *REQ-01* | *Engenheiro de Requisitos* |
 
                                       
 
