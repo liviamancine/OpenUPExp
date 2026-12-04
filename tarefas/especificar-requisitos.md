@@ -2,152 +2,49 @@
 
 **Descrição:** 
 
-Esta tarefa tem como objetivo especificar os requisitos de explicabilidade previamente analisados, documentando-os de forma estruturada, rastreável e verificável por meio de Histórias de Usuário (HU), critérios de aceitação (**confirmar**) - orientação para o desenvolvimento e validação???
+Esta tarefa descreve como especificar os requisitos de explicabilidade analisados, documentando-os por meio de Histórias de Usuário (HU), características da explicação e critérios de aceitação, de forma estruturada, rastreável e verificável.
 
 Observação:
-- A Visão da Explicabilidade encontra-se consolidada e estabelece o direcionamento estratégico da explicabilidade no projeto.
-- Os requisitos de explicabilidade foram elicitados e posteriormente analisados quanto à sua consistência, conflitos, dependências, viabilidade e prioridade.
-- Nesta tarefa, os requisitos refinados são especificados em um nível suficiente para apoiar o desenvolvimento, a validação e a rastreabilidade da solução (**confirmar**).
-- A especificação utiliza Histórias de Usuário como principal técnica para representar os requisitos de explicabilidade complementadas por critérios de aceitação.
-- O resultado desta atividade é o Documento de Requisitos de Explicabilidade (DRE).
+- A Visão da Explicabilidade está consolidada e estabelece o direcionamento estratégico da explicabilidade no projeto.
+- Os requisitos de explicabilidade foram elicitados (DRE, Parte 3) e analisados quanto aos aspectos de qualidade, tipos de explicação, conflitos, dependências, viabilidade e prioridade (DRE, Parte 4, versão aprovada).
+- Nesta tarefa, os requisitos selecionados para a iteração são especificados em nível suficiente para orientar a implementação e a validação dos mecanismos de explicação.
+- A especificação utiliza HU como principal técnica de representação, complementadas pelas características da explicação e por critérios de aceitação.
+- O resultado desta tarefa é a Parte 5 do Documento de Requisitos de Explicabilidade (DRE).
 
 [Disciplina: Requisitos](../disciplina/requisitos.md)
 
 **Objetivo**
 
-Especificar os requisitos de explicabilidade previamente analisados, transformando-os em requisitos claros, completos, consistentes, rastreáveis e verificáveis, de forma a orientar a implementação e a validação dos mecanismos de explicação do sistema.
+Transformar os requisitos de explicabilidade analisados em requisitos claros, completos, consistentes, rastreáveis e verificáveis, que orientem a implementação e a validação dos mecanismos de explicação do sistema de IA.
 
 ## Relacionamentos
 
 **Papéis**  
-- **Executor Principal:** [Engenheiro de Requisitos](../papeis/engenheiro-requisitos.md)  
-- **Executores Adicionais:** [Arquiteto de Software](../papeis/arquiteto-software.md), [Desenvolvedor](../papeis/desenvolvedor.md), [Especialista de Domínio](../papeis/especialista-dominio.md), [Stakeholders](../papeis/stakeholders.md)[Testador](../papeis/testador.md), [Especialista Regulação](../papeis/especialista-etica-regulacao.md), [Especialista em IA](../papeis/especialista-IA.md)
+- **Executor Principal:** [Engenheiro de Requisitos](../papeis/engenheiro-requisitos.md)
+- **Executores Adicionais:** [Stakeholders](../papeis/stakeholders.md), [Especialista de Domínio](../papeis/especialista-dominio.md), [Especialista em IA](../papeis/especialista-IA.md), [Especialista em Ética e Regulação](../papeis/especialista-regulação.md), [Arquiteto de Software](../papeis/arquiteto-software.md), [Desenvolvedor](../papeis/desenvolvedor.md), [Testador](../papeis/testador.md), [Gerente de Projeto](../papeis/gerente-projeto.md)
 
 **Entradas**  
 - **Obrigatório:**  
-  - [Visão da Explicabilidade](../artefatos/visao-explicabilidade.md)
-  - []
+  - [Documento de Requisitos de Explicabilidade - DRE](../artefatos/DRE.md) → Parte 4, Análise dos Requisitos (versão aprovada)
 - **Opcional:**  
-  - Nenhum
+  - [Visão da Explicabilidade](../artefatos/visao-explicabilidade.md)
+  - [Glossário](../artefatos/glossario.md)
 - **Saídas:**  
-    - [Especificação da Explicabilidade](../artefatos/ERD.md)
----
-## Passos
-
-***1. Especificar requisitos utilizando Histórias de Usuário***
-
-**O que fazer**
-
-Especificar cada requisito de explicabilidade utilizando HU, descrevendo de forma clara quem necessita da explicação, qual necessidade deve ser atendida e qual benefício é esperado.
-
-As HU devem representar o comportamento esperado do sistema sob a perspectiva do stakeholder, permitindo que a equipe compreenda o valor da explicação e sua contribuição para o processo decisório.
-
-Sempre que necessário, complementar a HU com informações que caracterizem o requisito de explicabilidade, como objetivo da explicação, contexto de uso, perfil do stakeholder e prioridade (CONFIRMAR).
-
-As histórias de usuário servirão como principal mecanismo de comunicação entre stakeholders, equipe de desenvolvimento e demais participantes do projeto, apoiando a implementação e a validação dos mecanismos de explicação.
-
-**Quem**
-
-Engenheiro de Requisitos, Stakeholders, Especialista de domínio e Especialista em IA (quando aplicável)
-
-**Onde registrar**
-
-[DRE](../artefatos/ERD.md)
-
-**Boas Práticas**
-
-- Escrever histórias utilizando linguagem simples, clara e orientada ao valor para o stakeholder.
-- Utilizar um padrão consistente para todas as histórias de usuário.
-- Especificar apenas uma necessidade principal por história.
-- Evitar incluir detalhes de implementação ou da técnica de explicabilidade.
-- Garantir rastreabilidade entre a história de usuário e o requisito refinado correspondente.
-- Validar as histórias junto aos stakeholders antes da definição dos critérios de aceitação.
-- Formato recomendado:
-  Como <stakeholder>
-
-  Quero <necessidade de explicabilidade>
-
-  Para <benefício esperado>.
-
-## Passos
-
-***2. Definir critérios de aceitação***
-
-**O que fazer**
-
-Definir critérios de aceitação para cada História de Usuário de Explicabilidade, estabelecendo condições objetivas que permitam verificar se o requisito foi implementado corretamente e atende às necessidades dos stakeholders.
-
-Os critérios de aceitação devem descrever o comportamento esperado do sistema, bem como as condições sob as quais a explicação deverá ser apresentada. 
-
-Os critérios devem ser mensuráveis, verificáveis e consistentes com os objetivos da explicabilidade identificados durante a análise.
-
-**Quem**
-
-Engenheiro de Requisitos, Stakeholders, Especialista de domínio e equipe de desenvolvimento (quando necessário)
-
-**Onde registrar**
-
-[DRE](../artefatos/ERD.md)
-
-**Boas Práticas**
-- Especificar critérios claros, objetivos e verificáveis.
-- Definir critérios independentes da tecnologia utilizada.
-- Garantir alinhamento entre os critérios de aceitação e os objetivos da explicabilidade.
-- Evitar critérios vagos, subjetivos ou de difícil validação.
-- Validar os critérios juntamente com os stakeholders.
-- Formato recomendado para facilitar a validação do requisito: Dado–Quando–Então (Given–When–Then) 
----
-## Passos
-
-***3. Especificar características da explicação***
-
-**O que fazer**
-
-Especificar as características esperadas para cada explicação associada às HU, descrevendo os elementos necessários para que a equipe de desenvolvimento compreenda o comportamento esperado da explicação. O objetivo é complementar as HU sem definir mecanismos específicos de implementação.
-
-As características podem incluir, entre outras:
-- objetivo da explicação;
-- público-alvo;
-- contexto de utilização;
-- nível de detalhamento esperado;
-- formato de apresentação (textual, visual, tabular ou combinado);
-- momento em que a explicação deve ser disponibilizada;
-- requisitos de qualidade associados.
-
-**Quem**
-
-Engenheiro de Requisitos, Especialista de domínio, Especialista em IA e Stakeholders
-
-**Onde registrar**
-
-[DRE](../artefatos/ERD.md)
-
-**Boas Práticas**
-- Descrever as características sob a perspectiva do stakeholder.
-- Evitar especificar algoritmos ou técnicas de explicabilidade.
-- Garantir consistência com os requisitos refinados.
-- Utilizar linguagem clara e objetiva.
-- Registrar somente informações relevantes para a implementação e validação.
+   - [Documento de Requisitos de Explicabilidade - DRE](../artefatos/DRE.md) → Parte 5, Especificação dos Requisitos (versão aprovada)
+   - Matriz de rastreabilidade (DRE, seção 5.5)
+   - [Glossário](../artefatos/glossario.md) (atualizado)
+   - Review Findings (quando a especificação não é aprovada)
 
 ---
-
 ## Passos
 
-***4. Estabelecer rastreabilidade***
+Os passos correspondem às atividades do processo de Especificação no BPMN do OpenUPExp: os passos 1 e 2 correspondem ao subprocesso 4.1, os passos 3 a 7 ao subprocesso 4.2 e o passo 8 ao subprocesso 4.3.
+
+***1. Revisar os requisitos analisados (4.1.1)***
 
 **O que fazer**
 
-Estabelecer a rastreabilidade entre os requisitos especificados e os artefatos produzidos nas etapas anteriores da Engenharia de Requisitos.
-
-Cada requisito especificado deve estar relacionado, sempre que aplicável, aos seguintes elementos:
-- requisito refinado correspondente;
-- HU;
-- stakeholder;
-- necessidade de explicabilidade;
-- critérios de aceitação;
-- prioridade.
-
-A rastreabilidade permite acompanhar a evolução dos requisitos ao longo do projeto, facilitando análises de impacto, manutenção e validação.
+Revisar a Parte 4 do DRE (versão aprovada) para compreender, de cada requisito, o aspecto de qualidade associado, o tipo e a forma de explicação definidos, os conflitos resolvidos, as dependências, a viabilidade e a prioridade. Essas informações são a base da especificação.
 
 **Quem**
 
@@ -155,25 +52,143 @@ Engenheiro de Requisitos.
 
 **Onde registrar**
 
-[DRE](../artefatos/ERD.md)
+Não há registro próprio. Dúvidas ou inconsistências encontradas na Parte 4 devem ser registradas na seção 5.6 Decisões e pendências (opcional).
 
 **Boas Práticas**
-- Manter identificadores únicos para cada requisito.
-- Garantir rastreabilidade bidirecional.
-- Atualizar os relacionamentos sempre que houver alterações.
-- Evitar registros duplicados.
-- Utilizar convenções consistentes de identificação.
+
+- Verificar se todos os requisitos aprovados na análise possuem tipo de explicação, viabilidade e prioridade registrados.
+- Consultar o Glossário para manter a mesma terminologia usada na análise.
+
 ---
 
-## Passos
-
-***5. Consolidar o Documento de Requisitos de Explicabilidade (DRE)***
+***2. Selecionar os requisitos para especificação (4.1.2)***
 
 **O que fazer**
 
-Organizar e consolidar todas as Histórias de Usuário, critérios de aceitação, características das explicações e informações complementares em um único Documento de Requisitos de Explicabilidade (DRE).
+Selecionar os requisitos que serão especificados na iteração atual, com base na priorização MoSCoW (DRE, seção 4.7), na viabilidade (seção 4.6) e nas dependências (seção 4.5). Requisitos classificados como Won't Have (for now) não são especificados nesta iteração.
 
-Antes da consolidação, verificar a consistência, completude e rastreabilidade dos requisitos especificados, assegurando que todas as informações necessárias para apoiar o desenvolvimento e a validação estejam devidamente registradas.
+**Quem**
+
+ngenheiro de Requisitos, com apoio do Gerente de Projeto.
+
+**Onde registrar**
+
+[DRE](../artefatos/DRE.md) → seção 5.1 Requisitos selecionados para especificação
+
+**Boas Práticas**
+- Iniciar pelos requisitos Must Have.
+- Incluir na seleção os requisitos dos quais um requisito selecionado depende.
+- Registrar a justificativa quando um requisito priorizado não for selecionado. 
+---
+
+
+***3. Especificar requisitos utilizando Histórias de Usuário (4.2.1)***
+
+**O que fazer**
+
+Especificar cada requisito selecionado utilizando HU, descrevendo quem necessita da explicação, qual necessidade deve ser atendida e qual benefício é esperado.
+
+As HU representam o comportamento esperado do sistema sob a perspectiva do stakeholder e servem como principal meio de comunicação entre stakeholders, equipe de desenvolvimento e demais participantes do projeto.
+
+**Quem**
+
+Engenheiro de Requisitos, Stakeholders, Especialista de Domínio e Especialista em IA (quando aplicável).
+
+**Onde registrar**
+
+[DRE](../artefatos/DRE.md) → seção 5.2 Histórias de Usuário
+
+**Boas Práticas**
+ Escrever as histórias em linguagem simples, clara e orientada ao valor para o stakeholder.
+- Utilizar um padrão consistente para todas as histórias.
+- Especificar apenas uma necessidade principal por história.
+- Evitar detalhes de implementação ou da técnica de explicabilidade.
+- Expressar no benefício ("Para") o efeito ligado ao aspecto de qualidade associado na análise (DRE, seção 4.2).
+- Formato recomendado:
+
+  Como <stakeholder>
+  Quero <necessidade de explicabilidade>
+  Para <benefício esperado>
+
+Exemplo:
+
+Como analista de crédito
+Quero ver os casos anteriores mais semelhantes à solicitação e o resultado de cada um
+Para entender e justificar ao cliente por que a solicitação foi aprovada ou negada
+---
+
+***4. Especificar as características da explicação (4.2.2)***
+
+**O que fazer**
+
+Especificar as características esperadas da explicação associada a cada HU, a partir do tipo e da forma de explicação definidos na análise (DRE, seção 4.3). O objetivo é complementar a HU com o que a equipe precisa saber sobre a explicação, sem definir algoritmos ou técnicas de implementação.
+
+As características podem incluir:
+
+- público-alvo;
+- tipo de explicação (por exemplo, Example-based Explanation);
+- conteúdo (elementos de informação apresentados, por exemplo, fatores, evidências, limitações);
+- forma de apresentação (textual, visual, numérica ou combinada);
+- nível de detalhamento e linguagem (técnica ou acessível);
+- momento (antes, durante ou após a decisão; sob demanda ou automática);
+- restrições aplicáveis (por exemplo, resolução de conflito registrada na seção 4.4).
+
+**Quem**
+
+Engenheiro de Requisitos, Especialista de Domínio, Especialista em IA e Stakeholders.
+
+**Onde registrar**
+
+[DRE](../artefatos/DRE.md) → seção 5.3 Características da explicação
+
+**Boas Práticas**
+- Descrever as características sob a perspectiva do stakeholder.
+- Manter consistência com o tipo e a forma definidos na análise; alterações devem ser justificadas.
+- Incorporar as resoluções de conflito (por exemplo, apresentar casos anonimizados quando houver restrição de privacidade).
+- Registrar somente informações relevantes para a implementação e a validação.
+
+---
+
+***5. Definir critérios de aceitação (4.2.3)***
+
+**O que fazer**
+
+Definir critérios de aceitação para cada HU, estabelecendo condições objetivas que permitam verificar se a explicação foi implementada conforme especificado. Os critérios devem cobrir as características definidas no passo 4.
+
+**Quem**
+
+Engenheiro de Requisitos, Stakeholders, Especialista de Domínio e Testador (quando necessário).
+
+**Onde registrar**
+
+[DRE](../artefatos/DRE.md) → seção 5.4 Critérios de aceitação
+
+**Boas Práticas**
+- Especificar critérios claros, objetivos e verificáveis.
+- Definir critérios independentes da tecnologia utilizada.
+- Evitar critérios vagos ou subjetivos (por exemplo, "a explicação deve ser clara"); preferir condições observáveis.
+- Validar os critérios com os stakeholders.
+- Formato recomendado: Dado–Quando–Então (Given–When–Then).
+
+  Exemplo:
+
+Dado que uma solicitação de crédito foi avaliada pelo sistema
+Quando o analista solicitar a explicação do resultado
+Então o sistema apresenta os casos anteriores mais semelhantes, com o resultado de cada um, sem exibir dados pessoais de outros clientes
+---
+
+***6. Estabelecer rastreabilidade (4.2.4)***
+
+**O que fazer**
+Relacionar cada requisito especificado aos artefatos das etapas anteriores, permitindo acompanhar sua origem e evolução e apoiar análises de impacto.
+
+Cada linha da matriz deve relacionar, quando aplicável:
+
+- necessidade da Visão (nome) e necessidade levantada (NEC);
+- requisito elicitado (REQ ou RC);
+- requisito do catálogo e aspecto de qualidade (DRE, seção 4.2);
+- prioridade;
+- HU e critérios de aceitação.
 
 **Quem**
 
@@ -181,41 +196,26 @@ Engenheiro de Requisitos
 
 **Onde registrar**
 
-[DRE](../artefatos/ERD.md)
+[DRE](../artefatos/DRE.md) → seção 5.5 Matriz de rastreabilidade
 
 **Boas Práticas**
-- Verificar a consistência entre os requisitos especificados.
-- Garantir que todos os requisitos possuam critérios de aceitação.
-- Confirmar a rastreabilidade com os artefatos produzidos anteriormente.
-- Padronizar a estrutura e a terminologia utilizadas no documento.
-- Controlar versões e histórico de alterações.
+- Manter identificadores únicos e convenções consistentes (por exemplo, HU-01, CA-01.1).
+- Garantir rastreabilidade bidirecional.
+- Atualizar a matriz sempre que houver alterações.
+- Evitar registros duplicados.
+
 ---
 
-## Passos
-
-***6. Obter consenso***
+***7. Obter consenso (4.2.5)***
 
 **O que fazer**
-Realizar uma revisão colaborativa do DRE com os stakeholders e a equipe do projeto para validar a especificação dos requisitos antes do início da implementação.
 
-A revisão deve confirmar que as HU, os critérios de aceitação e as características das explicações representam corretamente as necessidades identificadas durante as etapas de elicitação e análise.
-
-As decisões tomadas durante a revisão devem ser registradas, bem como eventuais ajustes necessários para a aprovação do documento.
+Conduzir uma revisão colaborativa da especificação com os stakeholders e a equipe do projeto, confirmando que as HU, as características da explicação e os critérios de aceitação representam corretamente as necessidades identificadas na elicitação e na análise.
 
 **Quem**
 
-Engenheiro de Requisitos, Gerente de Projeto, Arquiteto de software, Especialista de domínio, Especialista em IA e Stakeholders
+Engenheiro de Requisitos (facilitador), Stakeholders, Gerente de Projeto, Arquiteto de Software, Especialista de Domínio e Especialista em IA.
 
 **Onde registrar**
 
-[DRE](../artefatos/ERD.md)
-
-**Boas Práticas**
-- Promover revisões colaborativas com representantes dos principais stakeholders.
-- Registrar decisões, pendências e justificativas.
-- Resolver inconsistências antes do início da implementação.
-- Garantir alinhamento entre requisitos, critérios de aceitação e objetivos da explicabilidade.
-- Formalizar a aprovação do DRE quando aplicável.
-- 
-
----
+[DRE](../artefatos/DRE.md) → seção 5.6 Decisões e pendências (opcional)
